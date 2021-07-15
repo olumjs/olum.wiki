@@ -1,1 +1,1 @@
-Olumjs - 2021
+Olumjs and its tools are under MIT LICENSE - 2021
