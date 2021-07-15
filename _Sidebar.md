@@ -1,3 +1,3 @@
-* [Home](https://github.com/eissapk/olum/wiki/home)
-* [Router](https://github.com/eissapk/olum/wiki/router)
-  * [foo](foo)
+* [Home](home)
+* [Setup Router](router)
+* [Create Component](createComponent)

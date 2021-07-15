@@ -2,7 +2,7 @@
 
 <h1 align="center">Olumjs</h1>
 
-> _Welcome to the olum wiki!_
+_`Welcome to the olumjs wiki!`_
 
 ### Table of Contents:
 1. Set up router
