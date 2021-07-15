@@ -1,3 +1,3 @@
-* [Home](https://github.com/eissapk/olum/wiki/home.md)
-* [Router](https://github.com/eissapk/olum/wiki/router.md)
-  * [foo](https://github.com/eissapk/olum/wiki/foo.md)
+* [Home](https://github.com/eissapk/olum/wiki/home)
+* [Router](https://github.com/eissapk/olum/wiki/router)
+  * [foo](foo)
