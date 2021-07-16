@@ -33,15 +33,15 @@ const config = {
 
 ### Import components
 ```javascript
-import Home from "./views/home.js";
-import NotFound from "./views/notfound.js";
+import Home from "views/home.js";
+import NotFound from "views/notfound.js";
 ```
 > You can think of each one of these components as a `view` that will be injected in the User Interface and holds other little components like nav, header, sidebar and so on.
 
 ### Define application routes array
 ```javascript
-import Home from "./views/home.js";
-import NotFound from "./views/notfound.js";
+import Home from "views/home.js";
+import NotFound from "views/notfound.js";
 
 const routes = [
   { path: "/404", comp: NotFound },
@@ -54,8 +54,8 @@ const routes = [
 // import library
 import { Olum } from "olum"; 
 // import components
-import Home from "./views/home.js";
-import NotFound from "./views/notfound.js";
+import Home from "views/home.js";
+import NotFound from "views/notfound.js";
 
 // make routes array
 const routes = [
@@ -79,11 +79,11 @@ new Olum(config); // making instance and passing config object to it
 ### Simplifying the above code
 ```javascript
 import { Olum } from "olum";
-import Home from "./views/home.js";
-import NotFound from "./views/notfound.js";
+import Home from "views/home.js";
+import NotFound from "views/notfound.js";
 
 const routes = [{ path: "/404", comp: NotFound }, { path: "/", comp: Home }];
 new Olum({ mode: "history", root: "/", el: "#app", prefix: "app", err: "/404", routes});
 ```
-### A faster way of creating router logic
+### A faster way for generating router
 * Install [Olum Extension](https://marketplace.visualstudio.com/items?itemName=eissapk.olum) on `Visual Studio Code` and just type `olumr` and hit tab 
