@@ -6,3 +6,4 @@
 * [Create Service](services/Create-Service)
 * [Share Data Between Components](components/Share-Data-Between-Components)
 * [Use Helpers](helpers/Use-Helpers)
+* [Notes](Notes)
