@@ -72,3 +72,4 @@
 ### Don'ts
 * Don't invoke `data` method from inside `<template>` or `<style>` tags because it will lead to infinite loop just call any prop in `data` method directly so `this.style()` instead of `this.data().style` 
 * Don't remove `<style>` or `<template>` tag even if they are empty.
+* Don't add `.html` extension while importing `view/components` because html isn't a module so just add `.js` extension to all views/components whenever they location are.
