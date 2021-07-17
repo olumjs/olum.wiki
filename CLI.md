@@ -1,3 +1,4 @@
+> Regarding `Window OS` we recommend using [cmder](https://cmder.net/)
 ### Installation
 ```bash
 npm i -g olum-cli
