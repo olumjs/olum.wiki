@@ -111,8 +111,6 @@ export const api = new API();
         const ul = document.querySelector(".Two ul");
         ul.innerHTML = todos.map(todo => `<li>${todo.title}</li>`).join(""); // loop to inject todos in dom
       });
-
-      api.trigger(); // dispatch API service event 
     }
 
   }
